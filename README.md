@@ -2,7 +2,7 @@
 
 纯词库实现的 CSV / XLSX 读写库：读取电子表格为 JSON 对象数组，把 JSON 数据写入 xlsx / csv，支持追加行、工作表列表、日期识别与 CSV 公式注入防护。
 
-- 版本：1.0.0
+- 版本：1.0.1
 - 地址：`github.com/cjxpj/nebula-excel`
 
 ## 引入
