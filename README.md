@@ -1,6 +1,6 @@
 # Excel表格
 
-纯词库实现的 CSV / XLSX 读写库：读取电子表格为 JSON 对象数组，把 JSON 数据写入 xlsx / csv，支持追加行、工作表列表、日期识别与 CSV 公式注入防护。
+读取 CSV / XLSX 为 JSON 对象数组，或把 JSON 写成 xlsx / csv，支持追加行、工作表列表、日期识别与 CSV 公式注入防护。
 
 - 版本：1.0.7
 - 地址：`github.com/cjxpj/nebula-excel`
